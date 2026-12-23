@@ -40,9 +40,9 @@ Publications
 
 * Guangqiang Luan, **Pu Pang**\*, Quan Chen\*, Chen Chen, Wenda Tang, Deze Zeng, Li Li, Senbo Fu, Miaohe Lin, Xueqi Wu, Qian Peng, Minyi Guo. "Aethon: Performance-aware Memory Offloading for Co-running Applications in Public Clouds." International Conference on Parallel Processing (**ICPP**). 2026. [[Paper](https://dl.acm.org/doi/10.1145/3832810.3832813)]
 
-* Yaoxuan Li, **Pu Pang**\*, Yecheng Yang, Quan Chen, Zhengxuan Yan, Guoyao Xu\*, Guodong Yang, Liping Zhang, Minyi Guo. "WDP: Mitigating Interference in CPU Sharing Through Wake-up Delay Driven Preemption for QoS-aware Co-location." Symposium on Cloud Computing (**SoCC**). 2025. [[Paper](https://dl.acm.org/doi/10.1145/3772052.3772231)] 🏆**Best Paper Honorable Mention**
+* Han Zhao, Weihao Cui, Zeshen Zhang, Wenhao Zhang, Jiangtong Li, Quan Chen, Youmin Chen, **Pu Pang**, Zijun Li, Zhenhua Han, Yuqing Yang, Minyi Guo. "LEGO: Supporting LLM-enhanced Games with One Gaming GPU." International Symposium on High-Performance Computer Architecture (**HPCA**). 2026. [[Paper](https://ieeexplore.ieee.org/document/11408477)]
 
-* Han Zhao, Weihao Cui, Zeshen Zhang, Wenhao Zhang, Jiangtong Li, Quan Chen, Youmin Chen, **Pu Pang**, Zijun Li, Zhenhua Han, Yuqing Yang, Minyi Guo. "LEGO: Supporting LLM-enhanced Games with One Gaming GPU." International Symposium on High-Performance Computer Architecture (**HPCA**). 2025. [[Paper](https://ieeexplore.ieee.org/document/11408477)]
+* Yaoxuan Li, **Pu Pang**\*, Yecheng Yang, Quan Chen, Zhengxuan Yan, Guoyao Xu\*, Guodong Yang, Liping Zhang, Minyi Guo. "WDP: Mitigating Interference in CPU Sharing Through Wake-up Delay Driven Preemption for QoS-aware Co-location." Symposium on Cloud Computing (**SoCC**). 2025. [[Paper](https://dl.acm.org/doi/10.1145/3772052.3772231)] 🏆**Best Paper Honorable Mention**
 
 * Fanrong Du, Jiuchen Shi, Quan Chen, **Pu Pang**, Li Li, Minyi Guo. "Generating Microservice Graphs with Production Characteristics for Efficient Resource Scaling." International Conference on Supercomputing (**ICS**). 2025. [[Paper](https://dl.acm.org/doi/full/10.1145/3721145.3725761)] [[Code](https://github.com/dufanrong/DGG)] 
 
